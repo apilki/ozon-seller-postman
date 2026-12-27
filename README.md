@@ -1,6 +1,6 @@
 # @apilki/ozon-seller — Postman Collection
 
-**Запросов: 498 · Собрано: 2026-12-20**
+**Запросов: 498 · Собрано: 2026-12-27**
 
 Готовая [Postman Collection v2.1](postman/collection.json) для **OZON Seller API**: 498 запросов — все операции официальной спецификации, по папкам-разделам.
 
